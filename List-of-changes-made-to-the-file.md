@@ -13,6 +13,12 @@
 
 6) Background music with a .wav file and sound effects.
 
+7) Added "How to Play" in the menu to assist with playing the game.
+
+8) Added a Live Score to the game which will show the current score in the console.
+
+9) Revamped the background, snake, food, obstacle colours to make the game look more appealing.
+
 ## Changed
 1) Food disappearing rate has been slowed down.
 
